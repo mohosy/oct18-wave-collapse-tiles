@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave Collapse Tiles</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">Oct 18, 2025 Project</p>
+      <h1>Wave Collapse Tiles</h1>
+      <p>Generate constrained tile maps with a lightweight wave-function-collapse style solver.</p>
+    </header>
+
+    <section class="controls">
+      <label>Grid
+        <input id="size" type="range" min="8" max="28" value="16" />
+      </label>
+      <label>Seed
+        <input id="seed" type="number" value="2025" />
+      </label>
+      <button id="solve">Solve Map</button>
+      <button id="step">Step</button>
+      <button id="reset">Reset</button>
+      <span id="meta">State: ready</span>
+    </section>
+
+    <canvas id="scene" width="900" height="900" aria-label="tile map"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
